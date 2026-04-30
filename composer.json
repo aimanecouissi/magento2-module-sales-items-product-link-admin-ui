@@ -1,0 +1,40 @@
+{
+    "name": "aimanecouissi/module-sales-items-product-link-admin-ui",
+    "version": "1.0.0",
+    "description": "Link sales item names to Admin product edits",
+    "type": "magento2-module",
+    "keywords": [
+        "magento2",
+        "magento",
+        "adobe-commerce",
+        "sales",
+        "sales-item",
+        "product-link"
+    ],
+    "homepage": "https://github.com/aimanecouissi/magento2-module-sales-items-product-link-admin-ui",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Aimane Couissi",
+            "email": "contact@aimanecouissi.com",
+            "homepage": "https://www.aimanecouissi.com/",
+            "role": "Developer"
+        }
+    ],
+    "require": {
+        "php": "^8.3",
+        "magento/framework": "103.0.*"
+    },
+    "support": {
+        "issues": "https://github.com/aimanecouissi/magento2-module-sales-items-product-link-admin-ui/issues",
+        "source": "https://github.com/aimanecouissi/magento2-module-sales-items-product-link-admin-ui"
+    },
+    "autoload": {
+        "files": [
+            "registration.php"
+        ],
+        "psr-4": {
+            "AimaneCouissi\\SalesItemsProductLinkAdminUi\\": ""
+        }
+    }
+}
